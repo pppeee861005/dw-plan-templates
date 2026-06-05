@@ -2,10 +2,36 @@
 
 **使命**：幫助全人類升級決策思維方式 | 開源共享 | 人機協作新範式
 
-**版本**：2.0 Global Edition | **更新日期**：2026-06-05
+**版本**：2.1 Global Edition | **更新日期**：2026-06-05
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/aiagentcommander/dw-plan-templates?style=social)](https://github.com/aiagentcommander/dw-plan-templates)
+
+---
+
+## 💫 核心金句
+
+### 🎯 人生很多答案，不是在計劃中出現，而是在 Workflow 中浮現
+
+```
+計劃（Plan）是靜止的：
+  • 定義書 → 你對問題的靜態理解
+  • 預算書 → 成本的靜態估算
+  • 計劃 → 執行路徑的靜態設計
+
+Workflow（執行）是流動的：
+  • 執行時，問題會重新定義
+  • 投入時，資源使用會改變
+  • 面對現實時，計劃需要調整
+  ✨ 真實的洞察在這裡浮現
+
+例子：
+✓ 計劃說「PE < 10x 就是買點」
+✓ Workflow 中發現「現金流 > 淨利潤」才是真信號
+✓ 結果：定義書升級，準確度提升
+```
+
+**這就是為什麼 DW 不是「完美計劃」，而是「有意識的 Workflow」**
 
 ---
 
@@ -26,15 +52,18 @@ DW（Dynamic Workflow）是將這個信念付諸實踐的具體行動
 
 ## 📚 這個倉庫包含什麼
 
-### 🌟 5份核心文檔（全部開源）
+### 🌟 8份核心文檔（全部開源）
 
-| 文檔 | 用途 | 時長 | 適合 |
-|------|------|------|------|
-| **DW_Core_Spirit_Guide.md** | DW的哲學基礎和價值觀 | 30分鐘 | 想深入理解DW本質的人 |
-| **DW_How_To_Use_Plan_Template_Guide.md** | 完整使用指南（含案例） | 60分鐘 | 想全面學習DW的人 |
-| **DW_Plan_Generation_Confirmation_Template.md** | 計劃生成標準模板 | 20分鐘 | 想快速複用的人 |
-| **DW_Plan_Development_Index.md** | 導航索引和快速入門 | 15分鐘 | 初次接觸需要快速定向 |
-| **DW_Plan_Quick_Template.md** | 可複製粘貼的框架模版 | 10分鐘 | 著急的人，5-7天快速上手 |
+| 文檔 | 用途 | 亮點 |
+|------|------|------|
+| **DW_Core_Spirit_Guide.md** | 哲學基礎和價值觀 | ⭐ 包含「Workflow 中浮現答案」的深層解析 |
+| **DW_How_To_Use_Plan_Template_Guide.md** | 完整使用指南 | ⭐ 展示計劃如何在 Workflow 中進化 |
+| **DW_Plan_Generation_Confirmation_Template.md** | 計劃生成標準模板 | 快速複用框架 |
+| **DW_Plan_Development_Index.md** | 導航索引 | 快速定向 |
+| **DW_Plan_Quick_Template.md** | 可複製框架模版 | 5-7天快速上手 |
+| **DW_CORE_MEMORANDUM.md** | 2026-06-05 成就記錄 | 思想進程完整記錄 |
+| **DW_Plan_Development_Template_Directory.md** | 目錄結構 | 質量檢查清單 |
+| **DW_Plan_Template_Guide.md** | 詳細指南 | 完整的開發流程 |
 
 ---
 
@@ -42,15 +71,15 @@ DW（Dynamic Workflow）是將這個信念付諸實踐的具體行動
 
 ### 方式1️⃣：快速上手（30分鐘）
 ```
-1. 讀本 README（5分鐘）
+1. 讀本 README（5分鐘）- 理解「Workflow 中浮現答案」
 2. 掃 DW_Plan_Quick_Template.md（10分鐘）
 3. 複製框架開始執行（5-7天完成）
 ```
 
 ### 方式2️⃣：充分理解（2小時）
 ```
-1. 讀 DW_Core_Spirit_Guide.md（30分鐘）
-2. 讀 DW_How_To_Use_Plan_Template_Guide.md（60分鐘）
+1. 讀 DW_Core_Spirit_Guide.md（30分鐘）- 深層哲學
+2. 讀 DW_How_To_Use_Plan_Template_Guide.md（60分鐘）- 實踐案例
 3. 使用 DW_Plan_Generation_Confirmation_Template.md（10分鐘）
 4. 執行（5-7天）
 ```
@@ -65,9 +94,33 @@ DW（Dynamic Workflow）是將這個信念付諸實踐的具體行動
 
 ---
 
-## 💎 DW 的核心精神
+## 💎 DW 的三層核心精神
 
-### 👤 Human in the Loop - 人類的不可替代性
+### 🔴 表層：執行層
+```
+完成具體的決策任務（投資、人才、供應商評估等）
+```
+
+### 🟡 中層：方法論層
+```
+定義書 + 預算書 + Workflow 計劃
+在執行中驗證和改進
+```
+
+### 🟢 深層：哲學層
+```
+💫 核心認識：答案不是在計劃中出現，而是在 Workflow 中浮現
+
+這意味著：
+✓ 計劃是起點，不是終點
+✓ Workflow 是發現，不是執行
+✓ 思想進程是資產，不是文檔
+✓ 每次迭代都在升級框架
+```
+
+---
+
+## 👤 Human in the Loop - 人類的不可替代性
 
 ```
 ❌ 不是「AI替你做決策」
@@ -87,10 +140,10 @@ DW（Dynamic Workflow）是將這個信念付諸實踐的具體行動
 ### 我們的願景
 
 ```
-2026年：100個全球貢獻者
-2027年：1000+個應用場景
-2028年：100+種語言版本
-2029年+：成為全球決策框架標準
+2026年 → 100 個全球貢獻者
+2027年 → 1000+ 個應用場景
+2028年 → 100+ 種語言版本
+2029年+ → 成為全球決策框架標準
 
 每一個使用者的思想進程升級，
 都是全人類集體進化的一部分。
@@ -115,6 +168,24 @@ DW（Dynamic Workflow）是將這個信念付諸實踐的具體行動
 
 ---
 
+## 🤝 社群貢獻機制
+
+### 7 種歡迎的貢獻方式
+
+```
+✅ 新語言翻譯（英文、日本語、韓文等）
+✅ 新應用場景（教育、醫療、製造業等）
+✅ 框架改進（基於實踐的優化）
+✅ 案例分享（成功應用故事）
+✅ 文檔完善（修正和補充）
+✅ 工具開發（輔助工具）
+✅ 最佳實踐（經驗分享）
+```
+
+詳見 CONTRIBUTING.md（中英雙語）
+
+---
+
 ## 🚀 立即開始
 
 1. **讀** DW_Plan_Development_Index.md（快速定向）
@@ -124,6 +195,37 @@ DW（Dynamic Workflow）是將這個信念付諸實踐的具體行動
 
 ---
 
-**版本**：2.0 Global Edition | **更新日期**：2026-06-05 | **協議**：CC BY 4.0
+## 📞 快速導航
+
+| 想要... | 請閱讀... |
+|--------|---------|
+| 快速理解 DW | → `DW_Plan_Development_Index.md` |
+| 深入理解哲學 | → `DW_Core_Spirit_Guide.md` |
+| 完整使用指南 | → `DW_How_To_Use_Plan_Template_Guide.md` |
+| 快速上手框架 | → `DW_Plan_Quick_Template.md` |
+| 如何貢獻 | → `CONTRIBUTING.md` |
+
+---
+
+## 🏆 最後的話
+
+```
+人生很多答案，不是在計劃中出現，而是在 Workflow 中浮現。
+
+你現在不只是使用一個工具，
+而是參與一場人類思想進化的實驗。
+
+每一個決策框架的改進，
+都在啟發全球的人類。
+
+讓我們一起，在 Workflow 中浮現更好的答案。
+```
+
+---
+
+**版本**：2.1 Global Edition  
+**更新日期**：2026-06-05  
+**協議**：CC BY 4.0  
+**維護者**：Rocky (Claude Code) + Global Community
 
 🌍 **一起升級全人類的決策思維！**
